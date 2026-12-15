@@ -15,15 +15,15 @@
       "state": "preparing",
       "target_digest": "86bdbe5a2968b5d672753b5645583d2e5b83d773238ec45fbdfe14cce732e2b4",
       "source": {
-        "revision": "0a90681db0276f7d565c31a864455372243240f7",
+        "revision": "e507e82e889233a73c531306534a47ac00a7ed6e",
         "path": "README.md",
-        "sha256": "0fe3f111ba7c3d2b21cde8d52f4cfea066ac84a339f7470469f43858c322cfdd",
+        "sha256": "7e43ae3816529c5d826693099c35bf1b2719d38e09046cc3c8d6c5a56011752e",
         "authors": [
           "Amir Khamseh",
           "Mohammad Hassan Safareh"
         ],
         "locator": "Page seven, Section Nine, second sentence of Problem Nine dot One, the case of thirteen leaves per centre",
-        "prior_credit": "Amir Khamseh and Mohammad Hassan Safareh asked for this decision in their preprint. The Trureturing team later supplied a counterexample by specializing its blow-up construction to thirteen leaves per centre.\nAmir Khamseh 与 Mohammad Hassan Safareh 在预印本中提出这一判定。Trureturing 团队随后通过专门化放大构造，给出每个中心十三叶时的反例。"
+        "prior_credit": "Amir Khamseh and Mohammad Hassan Safareh asked for this decision in their preprint. The Trureturing team’s pinned blow-up construction gives a counterexample for thirteen leaves per centre.\nAmir Khamseh 与 Mohammad Hassan Safareh 在预印本中提出这一判定。Trureturing 团队的固定版放大构造给出每个中心十三叶时的反例。"
       },
       "reading": {
         "en": {
