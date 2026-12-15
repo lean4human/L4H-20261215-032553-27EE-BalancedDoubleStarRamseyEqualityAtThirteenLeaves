@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261215-032553-27EE-BalancedDoubleStarRamseyEqualityAtThirteenLeaves",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "86bdbe5a2968b5d672753b5645583d2e5b83d773238ec45fbdfe14cce732e2b4",
+      "source": {
+        "revision": "0a90681db0276f7d565c31a864455372243240f7",
+        "path": "README.md",
+        "sha256": "0fe3f111ba7c3d2b21cde8d52f4cfea066ac84a339f7470469f43858c322cfdd",
+        "authors": [
+          "Amir Khamseh",
+          "Mohammad Hassan Safareh"
+        ],
+        "locator": "Page seven, Section Nine, second sentence of Problem Nine dot One, the case of thirteen leaves per centre",
+        "prior_credit": "Amir Khamseh and Mohammad Hassan Safareh asked for this decision in their preprint. The Trureturing team later supplied a counterexample by specializing its blow-up construction to thirteen leaves per centre.\nAmir Khamseh 与 Mohammad Hassan Safareh 在预印本中提出这一判定。Trureturing 团队随后通过专门化放大构造，给出每个中心十三叶时的反例。"
+      },
+      "reading": {
+        "en": {
+          "statement": "Decide whether $R^3_2(D(13,13))=28$. Equivalently, decide whether every three-colouring of the edges of $K_{28}$ contains a copy of $D(13,13)$ whose edges omit a common colour. Prove this universal assertion or exhibit a three-colouring of $K_{28}$ for which every such copy uses all three colours.",
+          "title": "Three-colour Ramsey equality for the balanced double star with thirteen leaves per centre",
+          "value": "This decides whether the order of this specific double star suffices to force a colour-avoiding copy in an arbitrary three-colouring."
+        },
+        "zh": {
+          "statement": "判定 $R^3_2(D(13,13))$ 是否等于 $28$。等价地，判定完全图 $K_{28}$ 的每种三边染色是否都含有一个 $D(13,13)$ 副本，其所有树边共同避开至少一种颜色。请证明该全称命题，或给出 $K_{28}$ 的一种三边染色，使得其每个 $D(13,13)$ 副本的树边都用到三种颜色。",
+          "title": "每个中心十三叶的平衡双星三色避色拉姆齐等号问题",
+          "value": "本题判定完全图达到这棵特定双星的阶数时，任意三边染色是否已能保证出现避色副本。"
+        }
+      }
+    }
+  }
 }
